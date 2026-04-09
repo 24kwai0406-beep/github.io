@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>포트폴리오 | 손희준</title>
+
+  <!-- =============================================
+       기본 리셋 & 공통 스타일
+       나중에 별도 CSS 파일로 분리 가능
+  ============================================= -->
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #222;
+      background: #fff;
+    }
+
+    /* 공통 섹션 여백 */
+    section {
+      padding: 60px 24px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    /* 섹션 제목 */
+    section h2 {
+      font-size: 1.6rem;
+      margin-bottom: 24px;
+      border-bottom: 2px solid #222;
+      padding-bottom: 8px;
+    }
+
+    /* 내비게이션 */
+    #nav {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 12px 24px;
+      display: flex;
+      gap: 24px;
+    }
+    #nav a {
+      text-decoration: none;
+      color: #333;
+      font-size: 0.9rem;
+    }
+    #nav a:hover { text-decoration: underline; }
+  </style>
+</head>
+
+<body>
+
+  <!-- ================================================
+       내비게이션 바
+       각 섹션 앵커 링크 모음
+  ================================================ -->
+  <nav id="nav" role="navigation" aria-label="주요 메뉴">
+    <a href="#hero">홈</a>
+    <a href="#about">자기소개</a>
+    <a href="#activities">교내외 활동</a>
+    <a href="#projects">프로젝트</a>
+    <a href="#gallery">작품 갤러리</a>
+    <a href="#contact">연락처</a>
+  </nav>
+
+
+  <!-- ================================================
+       SECTION 1 — 히어로 (hero)
+       이름, 한 줄 소개, 대표 이미지 자리
+  ================================================ -->
+  <section id="hero">
+    <h1 id="hero-name">손희준</h1>
+    <p id="hero-tagline">꿈을 향해 나아가는 고등학생입니다.</p>
+
+    <!-- 프로필 사진 자리 — 나중에 <img>로 교체 -->
+    <div id="hero-photo-placeholder"
+         style="width:120px; height:120px; background:#eee; border-radius:50%; margin-top:16px; display:flex; align-items:center; justify-content:center; color:#999; font-size:0.8rem;">
+      사진
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       SECTION 2 — 자기소개 (about)
+       기본 정보, 가치관, 역량, 목표
+  ================================================ -->
+  <section id="about" aria-labelledby="about-heading">
+    <h2 id="about-heading">자기소개</h2>
+
+    <!-- 기본 정보 블록 -->
+    <div id="about-info">
+      <h3>기본 정보</h3>
+      <ul id="about-info-list">
+        <li><strong>이름:</strong> <span id="about-name">손희준</span></li>
+        <li><strong>학교:</strong> <span id="about-school">○○고등학교</span></li>
+        <li><strong>학년:</strong> <span id="about-grade">3학년</span></li>
+        <li><strong>희망 진로:</strong> <span id="about-major">컴퓨터공학</span></li>
+      </ul>
+    </div>
+
+    <!-- 자기소개 본문 -->
+    <div id="about-bio" style="margin-top:24px;">
+      <h3>나를 소개합니다</h3>
+      <p id="about-bio-text">
+        저는 항상 도전을 두려워하지 않습니다.
+        새로운 것을 배우고 성장하는 과정을 즐기며,
+        팀원들과 협력하여 더 큰 목표를 이루어 나가고자 합니다.
+      </p>
+    </div>
+
+    <!-- 핵심 역량 -->
+    <div id="about-skills" style="margin-top:24px;">
+      <h3>핵심 역량</h3>
+      <ul id="about-skills-list">
+        <li id="skill-1">리더십 및 팀워크</li>
+        <li id="skill-2">창의적 문제 해결</li>
+        <li id="skill-3">의사소통 능력</li>
+        <!-- skill-4, skill-5 … 필요 시 추가 -->
+      </ul>
+    </div>
+
+    <!-- 목표 -->
+    <div id="about-goal" style="margin-top:24px;">
+      <h3>목표</h3>
+      <p id="about-goal-text">
+        글로벌 무대에서 활약하는 IT 전문가가 되는 것이 저의 꿈입니다.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       SECTION 3 — 주요 교내외 활동 (activities)
+       각 활동은 activity-item 클래스로 통일
+  ================================================ -->
+  <section id="activities" aria-labelledby="activities-heading">
+    <h2 id="activities-heading">주요 교내외 활동</h2>
+
+    <ul id="activities-list" style="list-style:none; display:flex; flex-direction:column; gap:16px;">
+
+      <!-- 활동 항목 1 -->
+      <li class="activity-item" id="activity-1">
+        <time class="activity-year" datetime="2025">2025</time>
+        <h3 class="activity-title">학생회 부회장</h3>
+        <p class="activity-desc">전교생 대표로 학교 행사 기획 및 운영, 학생 의견 수렴</p>
+      </li>
+
+      <!-- 활동 항목 2 -->
+      <li class="activity-item" id="activity-2">
+        <time class="activity-year" datetime="2024">2024</time>
+        <h3 class="activity-title">과학 탐구 동아리 회장</h3>
+        <p class="activity-desc">교내 과학 탐구 대회 기획 및 진행, 후배 멘토링</p>
+      </li>
+
+      <!-- 활동 항목 3 -->
+      <li class="activity-item" id="activity-3">
+        <time class="activity-year" datetime="2024">2024</time>
+        <h3 class="activity-title">지역 봉사활동</h3>
+        <p class="activity-desc">지역 아동센터 학습 지원 봉사, 누적 200시간 달성</p>
+      </li>
+
+      <!-- 활동 항목 4 -->
+      <li class="activity-item" id="activity-4">
+        <time class="activity-year" datetime="2023">2023</time>
+        <h3 class="activity-title">코딩 경진대회 수상</h3>
+        <p class="activity-desc">○○시 청소년 창의 코딩 대회 최우수상 수상</p>
+      </li>
+
+      <!-- activity-5, activity-6 … 필요 시 위 구조 복사해 추가 -->
+    </ul>
+  </section>
+
+
+  <!-- ================================================
+       SECTION 4 — 프로젝트 경험 (projects)
+       각 프로젝트는 project-item 클래스로 통일
+  ================================================ -->
+  <section id="projects" aria-labelledby="projects-heading">
+    <h2 id="projects-heading">프로젝트 경험</h2>
+
+    <ul id="projects-list" style="list-style:none; display:flex; flex-direction:column; gap:24px;">
+
+      <!-- 프로젝트 1 -->
+      <li class="project-item" id="project-1">
+        <!-- 프로젝트 대표 이미지 자리 -->
+        <div class="project-thumb-placeholder"
+             style="width:100%; height:160px; background:#eee; display:flex; align-items:center; justify-content:center; color:#999; font-size:0.8rem; margin-bottom:12px;">
+          프로젝트 이미지
+        </div>
+        <h3 class="project-title">교내 커뮤니티 앱 개발</h3>
+        <p class="project-desc">학생들을 위한 정보 공유 앱 기획부터 개발까지 직접 진행</p>
+        <ul class="project-tags" style="list-style:none; display:flex; gap:8px; margin-top:8px; flex-wrap:wrap;">
+          <li class="project-tag">React Native</li>
+          <li class="project-tag">Firebase</li>
+        </ul>
+      </li>
+
+      <!-- 프로젝트 2 -->
+      <li class="project-item" id="project-2">
+        <div class="project-thumb-placeholder"
+             style="width:100%; height:160px; background:#eee; display:flex; align-items:center; justify-content:center; color:#999; font-size:0.8rem; margin-bottom:12px;">
+          프로젝트 이미지
+        </div>
+        <h3 class="project-title">환경 모니터링 IoT</h3>
+        <p class="project-desc">교실 내 공기질 측정 및 시각화 시스템 제작</p>
+        <ul class="project-tags" style="list-style:none; display:flex; gap:8px; margin-top:8px; flex-wrap:wrap;">
+          <li class="project-tag">Arduino</li>
+          <li class="project-tag">Python</li>
+        </ul>
+      </li>
+
+      <!-- 프로젝트 3 -->
+      <li class="project-item" id="project-3">
+        <div class="project-thumb-placeholder"
+             style="width:100%; height:160px; background:#eee; display:flex; align-items:center; justify-content:center; color:#999; font-size:0.8rem; margin-bottom:12px;">
+          프로젝트 이미지
+        </div>
+        <h3 class="project-title">AI 독서 추천 챗봇</h3>
+        <p class="project-desc">NLP 기반 개인 맞춤형 도서 추천 시스템</p>
+        <ul class="project-tags" style="list-style:none; display:flex; gap:8px; margin-top:8px; flex-wrap:wrap;">
+          <li class="project-tag">Python</li>
+          <li class="project-tag">OpenAI API</li>
+        </ul>
+      </li>
+
+      <!-- project-4 … 필요 시 위 구조 복사해 추가 -->
+    </ul>
+  </section>
+
+
+  <!-- ================================================
+       SECTION 5 — 작품 갤러리 (gallery)
+       사진 그리드 + 영상 슬롯 분리
+  ================================================ -->
+  <section id="gallery" aria-labelledby="gallery-heading">
+    <h2 id="gallery-heading">작품 갤러리</h2>
+
+    <!-- 5-A. 작품 사진 그리드 -->
+    <div id="gallery-photos">
+      <h3 style="margin-bottom:12px;">작품 사진</h3>
+      <div id="gallery-photo-grid"
+           style="display:grid; grid-template-columns:repeat(3,1fr); gap:12px;">
+
+        <!-- 사진 슬롯 — <img src="…">로 교체 예정 -->
+        <div class="gallery-photo-slot" id="gallery-photo-1"
+             style="aspect-ratio:1; background:#eee; display:flex; align-items:center; justify-content:center; color:#999; font-size:0.75rem;">
+          사진 1
+        </div>
+        <div class="gallery-photo-slot" id="gallery-photo-2"
+             style="aspect-ratio:1; background:#eee; display:flex; align-items:center; justify-content:center; color:#999; font-size:0.75rem;">
+          사진 2
+        </div>
+        <div class="gallery-photo-slot" id="gallery-photo-3"
+             style="aspect-ratio:1; background:#eee; display:flex; align-items:center; justify-content:center; color:#999; font-size:0.75rem;">
+          사진 3
+        </div>
+        <div class="gallery-photo-slot" id="gallery-photo-4"
+             style="aspect-ratio:1; background:#eee; display:flex; align-items:center; justify-content:center; color:#999; font-size:0.75rem;">
+          사진 4
+        </div>
+        <div class="gallery-photo-slot" id="gallery-photo-5"
+             style="aspect-ratio:1; background:#eee; display:flex; align-items:center; justify-content:center; color:#999; font-size:0.75rem;">
+          사진 5
+        </div>
+        <div class="gallery-photo-slot" id="gallery-photo-6"
+             style="aspect-ratio:1; background:#eee; display:flex; align-items:center; justify-content:center; color:#999; font-size:0.75rem;">
+          사진 6
+        </div>
+      </div>
+    </div>
+
+    <!-- 5-B. 소개 영상 슬롯 -->
+    <div id="gallery-video" style="margin-top:32px;">
+      <h3 style="margin-bottom:12px;">소개 영상</h3>
+      <!-- <video> 또는 <iframe> 태그로 교체 예정 -->
+      <div id="gallery-video-slot"
+           style="width:100%; height:220px; background:#eee; display:flex; align-items:center; justify-content:center; color:#999; font-size:0.85rem;">
+        동영상 자리 (파일 업로드 또는 YouTube URL)
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       SECTION 6 — 연락처 (contact)
+  ================================================ -->
+  <section id="contact" aria-labelledby="contact-heading">
+    <h2 id="contact-heading">연락처</h2>
+
+    <dl id="contact-list" style="display:grid; grid-template-columns:120px 1fr; gap:8px 16px;">
+      <dt>이메일</dt>
+      <dd><a id="contact-email" href="mailto:example@email.com">example@email.com</a></dd>
+
+      <dt>전화번호</dt>
+      <dd id="contact-phone">010-0000-0000</dd>
+
+      <dt>학교</dt>
+      <dd id="contact-school">○○고등학교</dd>
+
+      <dt>SNS / GitHub</dt>
+      <dd><a id="contact-sns" href="#">@yourhandle</a></dd>
+    </dl>
+  </section>
+
+
+  <!-- ================================================
+       푸터
+  ================================================ -->
+  <footer id="footer" style="text-align:center; padding:24px; font-size:0.8rem; color:#999; border-top:1px solid #eee;">
+    <p id="footer-copy">© 2025 손희준. All rights reserved.</p>
+  </footer>
+
+
+</body>
+</html>
